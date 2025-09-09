@@ -1,0 +1,61 @@
+{
+    "fileFormatVersion": "1",
+    "parameterSets": {
+        "dispenser": {
+            "attribution": "true",
+            "num_tokens": "100",
+            "part": "all",
+            "token_length": "64",
+            "token_thickness": "0.78000000000000003",
+            "token_width": "24"
+        },
+        "holder": {
+            "attribution": "true",
+            "num_tokens": "100",
+            "part": "holder",
+            "token_length": "64",
+            "token_thickness": "0.78000000000000003",
+            "token_width": "24"
+        },
+        "holder-short": {
+            "attribution": "true",
+            "num_tokens": "10",
+            "part": "holder",
+            "token_length": "64",
+            "token_thickness": "0.78000000000000003",
+            "token_width": "24"
+        },
+        "pusher": {
+            "attribution": "true",
+            "num_tokens": "100",
+            "part": "pusher",
+            "token_length": "64",
+            "token_thickness": "0.78000000000000003",
+            "token_width": "24"
+        },
+        "cap": {
+            "attribution": "true",
+            "num_tokens": "100",
+            "part": "cap",
+            "token_length": "64",
+            "token_thickness": "0.78000000000000003",
+            "token_width": "24"
+        },
+        "token": {
+            "attribution": "true",
+            "num_tokens": "100",
+            "part": "token",
+            "token_length": "64",
+            "token_thickness": "0.78000000000000003",
+            "token_width": "24"
+        },
+        "stack": {
+            "attribution": "true",
+            "num_tokens": "100",
+            "part": "tokens",
+            "token_length": "64",
+            "token_thickness": "0.78000000000000003",
+            "token_width": "24"
+        }
+    }
+}
