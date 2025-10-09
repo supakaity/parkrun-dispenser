@@ -3,15 +3,14 @@
     "parameterSets": {
         "dispenser": {
             "attribution": "true",
-            "num_tokens": "100",
-            "part": "all",
+            "num_tokens": "80",
             "token_length": "64",
             "token_thickness": "0.78000000000000003",
             "token_width": "24"
         },
         "holder": {
             "attribution": "true",
-            "num_tokens": "100",
+            "num_tokens": "80",
             "part": "holder",
             "token_length": "64",
             "token_thickness": "0.78000000000000003",
@@ -19,7 +18,7 @@
         },
         "holder-short": {
             "attribution": "true",
-            "num_tokens": "10",
+            "num_tokens": "20",
             "part": "holder",
             "token_length": "64",
             "token_thickness": "0.78000000000000003",
@@ -27,7 +26,7 @@
         },
         "pusher": {
             "attribution": "true",
-            "num_tokens": "100",
+            "num_tokens": "80",
             "part": "pusher",
             "token_length": "64",
             "token_thickness": "0.78000000000000003",
@@ -35,7 +34,7 @@
         },
         "cap": {
             "attribution": "true",
-            "num_tokens": "100",
+            "num_tokens": "80",
             "part": "cap",
             "token_length": "64",
             "token_thickness": "0.78000000000000003",
@@ -43,7 +42,7 @@
         },
         "token": {
             "attribution": "true",
-            "num_tokens": "100",
+            "num_tokens": "80",
             "part": "token",
             "token_length": "64",
             "token_thickness": "0.78000000000000003",
@@ -51,8 +50,104 @@
         },
         "stack": {
             "attribution": "true",
-            "num_tokens": "100",
+            "num_tokens": "80",
             "part": "tokens",
+            "token_length": "64",
+            "token_thickness": "0.78000000000000003",
+            "token_width": "24"
+        },
+        "loader": {
+            "attribution": "true",
+            "num_tokens": "80",
+            "part": "loader",
+            "token_gap": "0.20000000000000001",
+            "token_length": "64",
+            "token_thickness": "0.78000000000000003",
+            "token_width": "24"
+        },
+        "sorter": {
+            "attribution": "true",
+            "num_tokens": "80",
+            "part": "sorter",
+            "token_gap": "0.20000000000000001",
+            "token_length": "64",
+            "token_thickness": "0.78000000000000003",
+            "token_width": "24"
+        },
+        "stick": {
+            "attribution": "true",
+            "num_tokens": "80",
+            "part": "stick",
+            "token_gap": "0.20000000000000001",
+            "token_length": "64",
+            "token_thickness": "0.78000000000000003",
+            "token_width": "24"
+        },
+        "sorter and stick": {
+            "attribution": "true",
+            "num_tokens": "80",
+            "part": "sorter-all",
+            "token_gap": "0.20000000000000001",
+            "token_length": "64",
+            "token_thickness": "0.78000000000000003",
+            "token_width": "24"
+        },
+        "scraper": {
+            "attribution": "true",
+            "num_tokens": "100",
+            "part": "scraper",
+            "token_gap": "0.20000000000000001",
+            "token_length": "64",
+            "token_thickness": "0.78000000000000003",
+            "token_width": "24"
+        },
+        "inlay": {
+            "attribution": "true",
+            "num_tokens": "100",
+            "part": "inlays-int",
+            "token_gap": "0.20000000000000001",
+            "token_length": "64",
+            "token_thickness": "0.78000000000000003",
+            "token_width": "24"
+        },
+        "inlay-bottom": {
+            "attribution": "true",
+            "num_tokens": "100",
+            "part": "inlays-ext",
+            "token_gap": "0.20000000000000001",
+            "token_length": "64",
+            "token_thickness": "0.78000000000000003",
+            "token_width": "24"
+        },
+        "mask": {
+            "attribution": "true",
+            "mask_lot": "2",
+            "mask_size": "80",
+            "num_tokens": "100",
+            "part": "mask",
+            "token_gap": "0.20000000000000001",
+            "token_length": "64",
+            "token_thickness": "0.78000000000000003",
+            "token_width": "24"
+        },
+        "loadstick": {
+            "attribution": "true",
+            "mask_lot": "1",
+            "mask_size": "80",
+            "num_tokens": "80",
+            "part": "loadstick",
+            "token_gap": "0.20000000000000001",
+            "token_length": "64",
+            "token_thickness": "0.78000000000000003",
+            "token_width": "24"
+        },
+        "loadcap": {
+            "attribution": "true",
+            "mask_lot": "1",
+            "mask_size": "80",
+            "num_tokens": "80",
+            "part": "loadcap",
+            "token_gap": "0.20000000000000001",
             "token_length": "64",
             "token_thickness": "0.78000000000000003",
             "token_width": "24"
